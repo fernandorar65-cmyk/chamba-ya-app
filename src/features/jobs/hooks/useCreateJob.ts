@@ -21,8 +21,8 @@ export function useCreateJob() {
           setIsSubmitting(true);
           setError(null);
           try {
-            const created = await createJob(values);
-            resolve(created.id);
+            await createJob(values);
+            resolve(null);
           } catch (caught) {
             setError(apiErrorMessage(caught));
             resolve(null);

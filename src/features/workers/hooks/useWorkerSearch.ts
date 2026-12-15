@@ -1,11 +1,15 @@
 import { useCallback, useEffect, useState } from 'react';
 
+import type { WorkerProfile } from '@/features/workers/types/WorkerProfile';
 import { listWorkers } from '@/features/workers/services/workerService';
 import { filterWorkers } from '@/features/workers/utils/filterWorkers';
 import { useLocalCatalog } from '@/shared/hooks/useLocalCatalog';
 
 export function useWorkerSearch(initialQuery: string) {
-  const loader = useCallback(() => listWorkers(), []);
+  const loader = useCallback(async (): Promise<readonly WorkerProfile[] | null> => {
+    await listWorkers();
+    return null;
+  }, []);
   const catalog = useLocalCatalog(loader);
   const [query, setQuery] = useState(initialQuery);
 

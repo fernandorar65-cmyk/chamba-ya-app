@@ -24,6 +24,9 @@ export function HomeScreen() {
     <Screen reserveBottomInset={false}>
       {feed.status === 'loading' ? <LoadingState label="Cargando tu inicio…" /> : null}
       {feed.status === 'error' && feed.errorMessage ? <ErrorState message={feed.errorMessage} onRetry={feed.reload} /> : null}
+      {feed.status === 'ready' && !data ? (
+        <EmptyState title="Tu inicio está vacío" message="Cuando el servicio responda, aquí aparecen tus trabajadores y trabajos." />
+      ) : null}
       {feed.status === 'ready' && data ? (
         <View style={styles.body}>
           <View style={styles.header}>

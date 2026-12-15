@@ -1,5 +1,3 @@
-import type { ZodType } from 'zod';
-
 import { apiBaseUrl } from '@/config/api';
 import { ApiError } from '@/shared/services/apiError';
 
@@ -18,7 +16,7 @@ export function setAccessToken(token: string | null): void {
   accessToken = token;
 }
 
-export async function apiRequest<T>(path: string, schema: ZodType<T>, options: ApiRequestOptions = {}): Promise<T> {
+export async function apiRequest(path: string, options: ApiRequestOptions = {}): Promise<unknown> {
   const response = await fetch(buildUrl(path, options.query), {
     method: options.method ?? 'GET',
     headers: buildHeaders(options.body !== undefined),
@@ -34,12 +32,7 @@ export async function apiRequest<T>(path: string, schema: ZodType<T>, options: A
     throw new ApiError(response.status, messageForStatus(response.status, readServerMessage(payload)));
   }
 
-  const parsed = schema.safeParse(payload);
-  if (!parsed.success) {
-    throw new ApiError(response.status, 'La respuesta del servidor no tiene el formato esperado.');
-  }
-
-  return parsed.data;
+  return payload;
 }
 
 function buildUrl(path: string, query: Record<string, QueryValue> | undefined): string {

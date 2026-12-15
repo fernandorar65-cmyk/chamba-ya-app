@@ -29,7 +29,7 @@ export function useRegister() {
           setIsSubmitting(true);
           setError(null);
           try {
-            await registerAccount(role, values);
+            await registerAccount({ role, ...values });
             resolve(true);
           } catch (caught) {
             setError(apiErrorMessage(caught));
@@ -45,7 +45,7 @@ export function useRegister() {
   const resendCode = async () => {
     setError(null);
     try {
-      await requestVerificationCode(form.getValues('phone'));
+      await requestVerificationCode({ phone: form.getValues('phone') });
       setNotice('Te reenviamos el código por SMS.');
     } catch (caught) {
       setNotice(null);

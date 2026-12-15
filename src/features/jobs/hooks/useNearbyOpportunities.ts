@@ -1,12 +1,16 @@
 import { useCallback, useState } from 'react';
 
 import { applyToJob, listJobs } from '@/features/jobs/services/jobService';
+import type { JobPosting } from '@/features/jobs/types/JobPosting';
 import { filterOpportunities, type OpportunityFilter } from '@/features/jobs/utils/filterOpportunities';
 import { useLocalCatalog } from '@/shared/hooks/useLocalCatalog';
 import { apiErrorMessage } from '@/shared/services';
 
 export function useNearbyOpportunities() {
-  const loader = useCallback(() => listJobs(), []);
+  const loader = useCallback(async (): Promise<readonly JobPosting[] | null> => {
+    await listJobs();
+    return null;
+  }, []);
   const catalog = useLocalCatalog(loader);
   const [filter, setFilter] = useState<OpportunityFilter>('all');
   const [appliedIds, setAppliedIds] = useState<readonly string[]>([]);

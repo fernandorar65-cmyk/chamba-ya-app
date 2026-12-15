@@ -1,11 +1,15 @@
 import { useCallback, useState } from 'react';
 
 import { acceptApplication, getJob } from '@/features/jobs/services/jobService';
+import type { JobPosting } from '@/features/jobs/types/JobPosting';
 import { useLocalCatalog } from '@/shared/hooks/useLocalCatalog';
 import { apiErrorMessage } from '@/shared/services';
 
 export function usePublication(jobId: string) {
-  const loader = useCallback(() => getJob(jobId), [jobId]);
+  const loader = useCallback(async (): Promise<JobPosting | null> => {
+    await getJob(jobId);
+    return null;
+  }, [jobId]);
   const catalog = useLocalCatalog(loader);
   const [comparing, setComparing] = useState(false);
   const [acceptedId, setAcceptedId] = useState<string | null>(null);

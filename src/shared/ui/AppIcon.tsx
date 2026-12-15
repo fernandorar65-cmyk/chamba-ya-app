@@ -30,6 +30,13 @@ const icons = {
   tune: { ios: 'slider.horizontal.3', android: 'tune', web: 'tune' },
   hire: { ios: 'person.fill.viewfinder', android: 'person_search', web: 'person_search' },
   build: { ios: 'hammer.fill', android: 'construction', web: 'construction' },
+  settings: { ios: 'gearshape.fill', android: 'settings', web: 'settings' },
+  workHistory: { ios: 'list.bullet.clipboard', android: 'work_history', web: 'work_history' },
+  photos: { ios: 'photo.on.rectangle', android: 'photo_library', web: 'photo_library' },
+  map: { ios: 'map.fill', android: 'map', web: 'map' },
+  addPhoto: { ios: 'camera.fill', android: 'add_a_photo', web: 'add_a_photo' },
+  camera: { ios: 'camera.fill', android: 'photo_camera', web: 'photo_camera' },
+  send: { ios: 'paperplane.fill', android: 'send', web: 'send' },
 } as const;
 
 export type AppIconName = keyof typeof icons;
