@@ -1,0 +1,45 @@
+---
+description: Sistema Grafito y Azul Cobalto. Todas las pantallas de chamba-ya-app usan @/shared/theme.
+alwaysApply: true
+---
+
+# Diseño — Grafito y Azul Cobalto
+
+Toda screen y todo componente nuevo importa `@/shared/theme`. Los valores viven en `src/shared/theme/tokens.ts`. No copies hex, `fontSize`, `margin` ni `borderRadius` en la view.
+
+```tsx
+function createStyles(colors: AppColors) {
+  return StyleSheet.create({
+    screen: {
+      flex: 1,
+      backgroundColor: colors.surface,
+      paddingHorizontal: spacing.pageMargin,
+    },
+    title: { ...typography.headlineMd, color: colors.onSurface },
+    action: { backgroundColor: colors.accent, borderRadius: radius.md },
+    actionLabel: { ...typography.labelLg, color: colors.onAccent },
+  });
+}
+```
+
+## Roles
+
+- **Primary `#1E293B`:** títulos, tab activa, botón secundario, texto principal.
+- **Accent `#2563EB` / hover `#1D4ED8`:** única acción principal (Encontrar trabajadores, Contactar, Publicar, Postular). Label `#FFFFFF`.
+- **Superficies:** lienzo `#F8FAFC`, grupo `#F1F5F9`, tarjeta `#FFFFFF`, borde `outlineVariant`.
+- **Success, warning, error, verified:** solo estado. Nunca el botón de la acción principal.
+- En oscuro usa `colors` de `useChambaTheme()`. No declares otra paleta.
+
+## Tipo, espacio, forma
+
+- Inter en todo texto. JetBrains Mono solo en `typography.monoCode`.
+- En teléfono el título máximo es `displayLgMobile`. `displayLg` queda para anchos mayores.
+- Margen de página `spacing.pageMargin` (16). Escala: 4, 8, 12, 16, 24, 32.
+- Radios: `sm` 8, `md` 12, `lg` 16, `xl` 24, `full` pill.
+- Movimiento: `motion.stateChange` 120ms, `surfaceEnter` 220ms, `surfaceExit` 160ms.
+
+## Chrome y voz
+
+- Mobile-first 390. Tab bar fija con `bottomTabs`: Inicio, Explorar, Publicar, Mensajes, Mi perfil.
+- Español cercano y peruano. Precios en `S/`. Distritos reales de Lima y Callao.
+- Carga Inter y JetBrains Mono una sola vez en el layout raíz. La screen no elige otra familia.

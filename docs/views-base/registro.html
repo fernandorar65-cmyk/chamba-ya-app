@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="es"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro / Login — ChambaYA</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="c818ab1edbd0302d===../../design-systems/azul-turquesa/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+  globalThis.tailwind = globalThis.tailwind || {};
+  globalThis.tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          'primary': '#1E293B',
+          'on-primary': '#FFFFFF',
+          'primary-container': '#F1F5F9',
+          'on-primary-container': '#1E293B',
+          'accent': '#2563EB',
+          'accent-hover': '#1D4ED8',
+          'on-accent': '#FFFFFF',
+          'accent-container': '#DBEAFE',
+          'on-accent-container': '#1E40AF',
+          'success': '#15803D',
+          'on-success': '#FFFFFF',
+          'success-container': '#DCFCE7',
+          'on-success-container': '#14532D',
+          'warning': '#B45309',
+          'on-warning': '#FFFFFF',
+          'warning-container': '#FEF3C7',
+          'on-warning-container': '#78350F',
+          'error': '#BA1A1A',
+          'on-error': '#FFFFFF',
+          'error-container': '#FFDAD6',
+          'on-error-container': '#93000A',
+          'verified': '#0369A1',
+          'on-verified': '#FFFFFF',
+          'verified-container': '#E0F2FE',
+          'on-verified-container': '#0C4A6E',
+          'surface': '#F8FAFC',
+          'surface-container-lowest': '#FFFFFF',
+          'surface-container-low': '#F1F5F9',
+          'surface-container': '#E2E8F0',
+          'surface-container-high': '#CBD5E1',
+          'on-surface': '#0A2540',
+          'on-surface-variant': '#475569',
+          'outline': '#64748B',
+          'outline-variant': '#CBD5E1',
+          'scrim': '#0A2540',
+        },
+        borderRadius: {
+          'sm': '8px',
+          'DEFAULT': '12px',
+          'md': '12px',
+          'lg': '16px',
+          'xl': '24px',
+          'full': '9999px',
+        },
+        spacing: {
+          'gutter-xs': '4px',
+          'gutter-sm': '8px',
+          'gutter-md': '12px',
+          'gutter-lg': '16px',
+          'gutter-xl': '24px',
+          'section': '32px',
+          'page-margin': '16px',
+        },
+        fontFamily: {
+          'display': ['"Inter"', 'sans-serif'],
+          'headline': ['"Inter"', 'sans-serif'],
+          'title': ['"Inter"', 'sans-serif'],
+          'body': ['"Inter"', 'sans-serif'],
+          'label': ['"Inter"', 'sans-serif'],
+          'caption': ['"Inter"', 'sans-serif'],
+          'mono': ['"JetBrains Mono"', 'monospace'],
+        },
+        fontSize: {
+          'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+          'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+          'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+          'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+          'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+          'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+          'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+          'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+          'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+          'caption': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+          'mono-code': ['20px', { lineHeight: '28px', letterSpacing: '2px', fontWeight: '600' }],
+        },
+        transitionDuration: {
+          'state-change': '120ms',
+          'surface-enter': '220ms',
+          'surface-exit': '160ms',
+        },
+        transitionDelay: {
+          'state-change': '0ms',
+          'surface-enter': '0ms',
+          'surface-exit': '0ms',
+        },
+        transitionTimingFunction: {
+          'state-change': 'ease-out',
+          'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        },
+      },
+    },
+  };
+  if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+  </head>
+  <body class="bg-surface text-on-surface font-body">
+    <div class="min-h-[884px] max-w-md mx-auto bg-surface flex flex-col px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+      <header class="flex items-center justify-between py-gutter-sm mb-gutter-lg">
+        <a href="../v3-01-onboarding-splash/OnboardingSplashV3.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Volver" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Paso 1 de 2</span>
+      </header>
+  
+      <main class="flex-1 flex flex-col gap-gutter-xl">
+        <section class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">Bienvenido a ChambaYA</h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+            Ingresa rápido con tu celular o correo. Puedes contratar y trabajar desde la misma cuenta.
+          </p>
+        </section>
+  
+        <section class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">¿Cómo quieres empezar?</span>
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <button type="button" onclick="selectRole(&#39;contratar&#39;)" id="role-contratar" class="flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-primary-container border-2 border-primary text-left">
+              <span class="material-symbols-outlined text-primary text-headline-md">person_search</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Quiero contratar</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">Buscar ayuda o publicar</span>
+            </button>
+            <button type="button" onclick="selectRole(&#39;trabajar&#39;)" id="role-trabajar" class="flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant text-left">
+              <span class="material-symbols-outlined text-on-surface-variant text-headline-md">construction</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Quiero trabajar</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">Ofrecer mi oficio</span>
+            </button>
+          </div>
+        </section>
+  
+        <form class="flex flex-col gap-gutter-lg bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-lg shadow-sm">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Tu nombre</span>
+            <input type="text" value="María Fernanda Quispe" placeholder="Ej. María Fernanda Quispe" class="w-full bg-surface border border-outline-variant rounded-DEFAULT px-gutter-lg py-gutter-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+  
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Distrito en Lima o Callao</span>
+            <select class="w-full bg-surface border border-outline-variant rounded-DEFAULT px-gutter-lg py-gutter-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+              <option selected>Santiago de Surco</option>
+              <option>Miraflores</option>
+              <option>San Miguel</option>
+              <option>Callao</option>
+              <option>Los Olivos</option>
+              <option>San Borja</option>
+              <option>Jesús María</option>
+            </select>
+          </label>
+  
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Celular o correo electrónico</span>
+            <div class="flex gap-gutter-sm">
+              <span class="inline-flex items-center px-gutter-md rounded-DEFAULT bg-surface-container-low border border-outline-variant font-label text-label-lg text-on-surface tabular-nums">+51</span>
+              <input type="tel" value="987 654 321" inputmode="numeric" class="flex-1 bg-surface border border-outline-variant rounded-DEFAULT px-gutter-lg py-gutter-md text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+            </div>
+          </label>
+  
+          <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-surface-container-low">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Código de verificación SMS</span>
+              <button type="button" data-design-text-token="label-sm" class="font-label text-label-sm text-primary underline">Reenviar</button>
+            </div>
+            <div class="grid grid-cols-4 gap-gutter-sm">
+              <input type="text" maxlength="1" value="4" class="text-center font-mono text-mono-code bg-surface border border-primary rounded-DEFAULT py-gutter-sm text-primary">
+              <input type="text" maxlength="1" value="8" class="text-center font-mono text-mono-code bg-surface border border-primary rounded-DEFAULT py-gutter-sm text-primary">
+              <input type="text" maxlength="1" value="2" class="text-center font-mono text-mono-code bg-surface border border-outline-variant rounded-DEFAULT py-gutter-sm text-primary">
+              <input type="text" maxlength="1" placeholder="•" class="text-center font-mono text-mono-code bg-surface border border-outline-variant rounded-DEFAULT py-gutter-sm text-primary">
+            </div>
+          </div>
+        </form>
+      </main>
+  
+      <footer class="pt-gutter-xl pb-gutter-sm flex flex-col gap-gutter-md">
+        <a href="../v3-03-inicio-home/InicioHomeV3.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center bg-accent hover:bg-accent-hover text-on-accent font-label text-label-lg px-gutter-xl py-gutter-md rounded-DEFAULT transition-colors">
+          <span data-design-text-token="label-lg">Ingresar a ChambaYA</span>
+        </a>
+        <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant text-center">
+          Luego podrás activar ambos roles desde Mi perfil.
+        </p>
+      </footer>
+    </div>
+  
+    <script>
+      function selectRole(role) {
+        const c = document.getElementById('role-contratar');
+        const t = document.getElementById('role-trabajar');
+        if (role === 'contratar') {
+          c.className = 'flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-primary-container border-2 border-primary text-left';
+          t.className = 'flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant text-left';
+        } else {
+          t.className = 'flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-primary-container border-2 border-primary text-left';
+          c.className = 'flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant text-left';
+        }
+      }
+    </script>
+  
+  
+  </body></html>

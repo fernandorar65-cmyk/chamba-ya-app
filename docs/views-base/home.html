@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang="es"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio (Home) — ChambaYA</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="c818ab1edbd0302d===../../design-systems/azul-turquesa/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+  globalThis.tailwind = globalThis.tailwind || {};
+  globalThis.tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          'primary': '#1E293B',
+          'on-primary': '#FFFFFF',
+          'primary-container': '#F1F5F9',
+          'on-primary-container': '#1E293B',
+          'accent': '#2563EB',
+          'accent-hover': '#1D4ED8',
+          'on-accent': '#FFFFFF',
+          'accent-container': '#DBEAFE',
+          'on-accent-container': '#1E40AF',
+          'success': '#15803D',
+          'on-success': '#FFFFFF',
+          'success-container': '#DCFCE7',
+          'on-success-container': '#14532D',
+          'warning': '#B45309',
+          'on-warning': '#FFFFFF',
+          'warning-container': '#FEF3C7',
+          'on-warning-container': '#78350F',
+          'error': '#BA1A1A',
+          'on-error': '#FFFFFF',
+          'error-container': '#FFDAD6',
+          'on-error-container': '#93000A',
+          'verified': '#0369A1',
+          'on-verified': '#FFFFFF',
+          'verified-container': '#E0F2FE',
+          'on-verified-container': '#0C4A6E',
+          'surface': '#F8FAFC',
+          'surface-container-lowest': '#FFFFFF',
+          'surface-container-low': '#F1F5F9',
+          'surface-container': '#E2E8F0',
+          'surface-container-high': '#CBD5E1',
+          'on-surface': '#0A2540',
+          'on-surface-variant': '#475569',
+          'outline': '#64748B',
+          'outline-variant': '#CBD5E1',
+          'scrim': '#0A2540',
+        },
+        borderRadius: {
+          'sm': '8px',
+          'DEFAULT': '12px',
+          'md': '12px',
+          'lg': '16px',
+          'xl': '24px',
+          'full': '9999px',
+        },
+        spacing: {
+          'gutter-xs': '4px',
+          'gutter-sm': '8px',
+          'gutter-md': '12px',
+          'gutter-lg': '16px',
+          'gutter-xl': '24px',
+          'section': '32px',
+          'page-margin': '16px',
+        },
+        fontFamily: {
+          'display': ['"Inter"', 'sans-serif'],
+          'headline': ['"Inter"', 'sans-serif'],
+          'title': ['"Inter"', 'sans-serif'],
+          'body': ['"Inter"', 'sans-serif'],
+          'label': ['"Inter"', 'sans-serif'],
+          'caption': ['"Inter"', 'sans-serif'],
+          'mono': ['"JetBrains Mono"', 'monospace'],
+        },
+        fontSize: {
+          'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+          'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+          'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+          'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+          'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+          'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+          'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+          'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+          'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+          'caption': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+          'mono-code': ['20px', { lineHeight: '28px', letterSpacing: '2px', fontWeight: '600' }],
+        },
+        transitionDuration: {
+          'state-change': '120ms',
+          'surface-enter': '220ms',
+          'surface-exit': '160ms',
+        },
+        transitionDelay: {
+          'state-change': '0ms',
+          'surface-enter': '0ms',
+          'surface-exit': '0ms',
+        },
+        transitionTimingFunction: {
+          'state-change': 'ease-out',
+          'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        },
+      },
+    },
+  };
+  if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+  </head>
+  <body class="bg-surface text-on-surface font-body">
+    <div class="min-h-[884px] max-w-md mx-auto bg-surface pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+      <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between">
+        <div class="flex flex-col">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Hola, María</span>
+          <button type="button" class="inline-flex items-center gap-gutter-xs text-on-surface-variant mt-gutter-xs">
+            <span class="material-symbols-outlined text-accent-hover text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">location_on</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Surco, Lima</span>
+            <span class="material-symbols-outlined text-label-lg">expand_more</span>
+          </button>
+        </div>
+        <a href="../v3-10-mi-perfil/MiPerfilV3.html" class="relative">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuzLUFn6DdqIGbZGS96Ayt1KP7r_HzmA7MiiHN8qtIHMd5gIl8OjFsrLX1NhhiFGnU47nGuDRV5yODT80GMVht-2aVf_6dhixyMkcTCLXPz5Oj_xWy7nxWl3SfWnmO_ac1ZM2WRO692gRBgdikEHyxbt8D6JhSsbN6c3NGFcCydQrYHhW9xoL-Rb2b9HVTnFuzZfOPecn53RV-XYUmEu1McwVDjMDDzGcp8Fa7NehL0PijmfLg" alt="María" class="w-11 h-11 rounded-full object-cover border border-outline-variant" data-stitch-original-src="ec8d2de8e22ed354===../../images/worker_maria.jpg">
+        </a>
+      </header>
+  
+      <main class="px-page-margin flex flex-col gap-gutter-xl">
+        <section class="flex flex-col gap-gutter-md">
+          <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" class="flex items-center gap-gutter-md bg-surface-container-lowest border border-outline-variant rounded-lg px-gutter-lg py-gutter-md shadow-sm">
+            <span class="material-symbols-outlined text-primary text-headline-md">search</span>
+            <span data-design-text-token="body-lg" class="text-body-lg text-on-surface-variant flex-1">¿Qué necesitas hacer?</span>
+            <span class="material-symbols-outlined text-on-surface-variant text-title-md">tune</span>
+          </a>
+  
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center text-center bg-accent hover:bg-accent-hover text-on-accent font-label text-label-lg px-gutter-lg py-gutter-md rounded-DEFAULT transition-colors">
+              <span data-design-text-token="label-lg">Encontrar trabajadores</span>
+            </a>
+            <a href="../v3-06-publicar-trabajo/PublicarTrabajoV3.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center text-center bg-surface-container-lowest hover:bg-surface-container-low text-primary border border-primary font-label text-label-lg px-gutter-lg py-gutter-md rounded-DEFAULT transition-colors">
+              <span data-design-text-token="label-lg">Publicar un trabajo</span>
+            </a>
+          </div>
+        </section>
+  
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Categorías populares</h2>
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Ver todas</a>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" class="flex flex-col items-center gap-gutter-xs bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-md text-center">
+              <span class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined">plumbing</span>
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Gasfitería</span>
+            </a>
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" class="flex flex-col items-center gap-gutter-xs bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-md text-center">
+              <span class="w-10 h-10 rounded-full bg-accent-container flex items-center justify-center text-on-accent-container">
+                <span class="material-symbols-outlined">bolt</span>
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Electricidad</span>
+            </a>
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" class="flex flex-col items-center gap-gutter-xs bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-md text-center">
+              <span class="w-10 h-10 rounded-full bg-verified-container flex items-center justify-center text-verified">
+                <span class="material-symbols-outlined">cleaning_services</span>
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Limpieza</span>
+            </a>
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" class="flex flex-col items-center gap-gutter-xs bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-md text-center">
+              <span class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined">local_shipping</span>
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Mudanzas</span>
+            </a>
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" class="flex flex-col items-center gap-gutter-xs bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-md text-center">
+              <span class="w-10 h-10 rounded-full bg-accent-container flex items-center justify-center text-on-accent-container">
+                <span class="material-symbols-outlined">format_paint</span>
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Pintura</span>
+            </a>
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" class="flex flex-col items-center gap-gutter-xs bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-md text-center">
+              <span class="w-10 h-10 rounded-full bg-success-container flex items-center justify-center text-success">
+                <span class="material-symbols-outlined">engineering</span>
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Ayudantes</span>
+            </a>
+          </div>
+        </section>
+  
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Trabajadores cercanos</h2>
+            <a href="../v3-04-resultados-busqueda/ResultadosBusquedaV3.html" data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Explorar</a>
+          </div>
+          <div class="flex flex-col gap-gutter-md">
+            <a href="../v3-05-perfil-trabajador/PerfilTrabajadorV3.html" class="bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-lg shadow-sm flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPcTgOM_UOY8ONMtr_jNe5edq1DNop0EmlzkHQQ1fw7j3hh8sHcL3uSmt-LY7q2gcEZ9lbtF8evzJJo3SY2QdvS3gr-CJgkPayImut7fz85B8ucrgkLTr4zm4vxByGEe405bdrL11sJMRfTmmkF-UblRnq9RVUqfni6wf2mmM_Ygw20EGLTXr2GBLRO3PVVMUjxfI9W9Wxw6jqw1dBZFjFo7aZiNnGDSuJ7nHzdC2vZlyI2Si8Sg" alt="Carlos Mendoza" class="w-14 h-14 rounded-full object-cover shrink-0" data-stitch-original-src="790c1c545607cad6===../../images/worker_carlos.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Carlos Mendoza</h3>
+                  <span class="material-symbols-outlined text-verified text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                </div>
+                <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Gasfitero · Surco</p>
+                <div class="flex items-center gap-gutter-sm mt-gutter-xs">
+                  <span class="inline-flex items-center gap-gutter-xs text-label-sm font-label text-on-surface tabular-nums">
+                    <span class="material-symbols-outlined text-warning text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                    4.9 (64)
+                  </span>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-success bg-success-container px-gutter-sm py-gutter-xs rounded-full">Disponible hoy</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </a>
+  
+            <a href="../v3-05-perfil-trabajador/PerfilTrabajadorV3.html" class="bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-lg shadow-sm flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7SnfSLfR3KJ8n2ZnWLot5uYYKTWooSgzWbf4W38qmXx67gJOmJ7COOSubP6jurPvR0mVdgOv0L-wFsxVASymqBbtgi1NBTVkwe8ZUuxiv8SttLJPm2kxLXRIzspJ6dNFxQDqTFXSN9sxRmyMVir26uTft11HkOOEpZYr0lownyb4JBalUc39nxK2XALMpWGIPcuFm_KyFM8xQFlQNfCKTglSiYEOhTSHtgd0-2xcFGjLoCA" alt="Luis Huamán" class="w-14 h-14 rounded-full object-cover shrink-0" data-stitch-original-src="8cc065c105d7a100===../../images/worker_luis.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Luis Huamán</h3>
+                  <span class="material-symbols-outlined text-verified text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                </div>
+                <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Electricista · Miraflores y Surco</p>
+                <div class="flex items-center gap-gutter-sm mt-gutter-xs">
+                  <span class="inline-flex items-center gap-gutter-xs text-label-sm font-label text-on-surface tabular-nums">
+                    <span class="material-symbols-outlined text-warning text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                    4.8 (41)
+                  </span>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-primary tabular-nums">Desde S/ 70</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </a>
+          </div>
+        </section>
+  
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Oportunidades recientes</h2>
+            <a href="../v3-08-explorar-oportunidades/ExplorarOportunidadesV3.html" data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Ver más</a>
+          </div>
+          <a href="../v3-07-detalle-oportunidad/DetalleOportunidadV3.html" class="bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Instalación de terma eléctrica</h3>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary tabular-nums">S/ 150</span>
+            </div>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Surco · Mañana 10:00 a.m. · 1 trabajador</p>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-verified">3 postulaciones</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Ver detalle →</span>
+            </div>
+          </a>
+        </section>
+  
+        <section class="flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Trabajadores destacados</h2>
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <a href="../v3-05-perfil-trabajador/PerfilTrabajadorV3.html" class="bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-md shadow-sm flex flex-col items-center text-center gap-gutter-xs">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3H7Rm9HsVa6C5feiiyLvqvYzNnviujl2hVgItQQOJYF36EIXgnIBoJGnZaOGUmz3e8b-bPwSFABvT-abuktDM8oCIZ5YJdRs7XvaL6Fkj7i8LrgSL1nRqgeF2BtH4vqcTTLdQVkpzvhBG4QxTn-1Dt6TrXKnFkyWBZUAW9nCOTR447fcmDrQxwAI5GW6my4rssjRoKkYzKgg9kFxVRlHjg3ZPBmXJgGrXney5iVw06-8qW7c" alt="Rosa Paredes" class="w-16 h-16 rounded-full object-cover" data-stitch-original-src="40de8bbc34291659===../../images/worker_rosa.jpg">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Rosa Paredes</h3>
+              <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">Limpieza · San Miguel</p>
+              <span class="inline-flex items-center gap-gutter-xs text-label-sm font-label text-on-surface tabular-nums">
+                <span class="material-symbols-outlined text-warning text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                5.0 (52)
+              </span>
+            </a>
+            <a href="../v3-05-perfil-trabajador/PerfilTrabajadorV3.html" class="bg-surface-container-lowest border border-outline-variant/60 rounded-lg p-gutter-md shadow-sm flex flex-col items-center text-center gap-gutter-xs">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDggHDNd23xRbz4Y-tEOHWlhYLipX3pSUWzS6rZ-wpKhdwrrGBV4bbFVSzjdy9KvjoQci2CHI3WZvRNANmrXWno7ey0oVRHO6dMfzxKhnEfcTXZhXBKAwI0sJo1cyUdYkZFdX2CiBVJBzGFTw3FJx8VD2bpcXDc4ilSsEAd5ltLPycVStK_n0xV0WB5oRg5bfCKoqcjlawI0x5eBdBQv34VtLo4ViN5pCq3QqMV9njaF_qA9Rs" alt="Diego Torres" class="w-16 h-16 rounded-full object-cover" data-stitch-original-src="050adb785d51985d===../../images/worker_diego.jpg">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Diego Torres</h3>
+              <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">Pintura · Callao</p>
+              <span class="inline-flex items-center gap-gutter-xs text-label-sm font-label text-on-surface tabular-nums">
+                <span class="material-symbols-outlined text-warning text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                4.9 (29)
+              </span>
+            </a>
+          </div>
+        </section>
+      </main>
+  
+      <nav aria-label="Navegación principal" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-surface-container-lowest border-t border-outline-variant/80 px-gutter-sm py-gutter-sm z-40">
+        <div class="grid grid-cols-5 items-center">
+          <a href="../v3-03-inicio-home/InicioHomeV3.html" class="flex flex-col items-center gap-gutter-xs text-primary">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Inicio</span>
+          </a>
+          <a href="../v3-08-explorar-oportunidades/ExplorarOportunidadesV3.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined">explore</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Explorar</span>
+          </a>
+          <a href="../v3-06-publicar-trabajo/PublicarTrabajoV3.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-accent-hover" style="font-variation-settings: &#39;FILL&#39; 1;">add_circle</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Publicar</span>
+          </a>
+          <a href="../v3-09-mensajes-chat/MensajesChatV3.html" class="relative flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined">chat_bubble</span>
+            <span class="absolute -top-1 right-3 min-w-5 h-5 px-1 bg-accent text-on-accent rounded-full font-label text-caption flex items-center justify-center tabular-nums">2</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Mensajes</span>
+          </a>
+          <a href="../v3-10-mi-perfil/MiPerfilV3.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+            <span class="material-symbols-outlined">person</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Mi perfil</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  
+  
+  </body></html>

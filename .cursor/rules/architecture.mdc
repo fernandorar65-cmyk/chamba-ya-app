@@ -1,0 +1,53 @@
+---
+description: Arquitectura modular por features en chamba-ya-app. Rutas finas, UI, dominio y datos separados.
+alwaysApply: true
+---
+
+# Arquitectura
+
+Estas rules gobiernan solo `chamba-ya-app` (Expo / React Native). No uses aquí las capas de `chamba-ya-api` ni convenciones de otros proyectos (NestJS, Quarkus, `empresa_id`, Flyway).
+
+La navegación ya es **Expo Router** (sobre React Navigation). Las rutas viven en `src/app/` y solo componen una screen. No crees un `App.tsx` ni un navigator paralelo.
+
+```
+src/
+  app/                     # layouts y rutas finas de Expo Router
+  features/<feature>/
+    components/
+    screens/
+    hooks/
+    services/
+    types/
+    utils/
+    index.ts               # API pública: solo lo que otras features pueden importar
+  shared/                  # UI, hooks, services, utils, types, constants, theme
+  config/
+assets/                    # alias ya existente: @/assets/*
+```
+
+Imports absolutos: `@/features/...`, `@/shared/...`. TypeScript en `strict`. Prohibido `any` salvo un comentario que diga por qué.
+
+## Capas
+
+- **Presentación:** screens y components. Render y eventos. Sin lógica de negocio. Componentes funcionales, pequeños.
+- **Dominio:** hooks (`useAuth`) y funciones puras. Validación, transformación y orquestación. Sin APIs de UI de React Native si se puede evitar.
+- **Datos:** services, repositorios, storage. Estado de servidor con TanStack Query cuando haga falta. Abstrae el servicio externo detrás de una interfaz cuando crezca.
+
+Composición sobre herencia. Una feature no importa carpetas internas de otra: solo su `index.ts`.
+
+## Al generar código
+
+1. Nombra la feature. Si el límite no está claro, pregunta antes de escribir.
+2. Screen y componentes de presentación.
+3. Hook con la lógica.
+4. Service si hay red o storage.
+5. Exporta solo la API pública en `features/<feature>/index.ts`.
+6. La ruta en `src/app/` queda así:
+
+```tsx
+import { LoginScreen } from '@/features/auth';
+
+export default function LoginRoute() {
+  return <LoginScreen />;
+}
+```

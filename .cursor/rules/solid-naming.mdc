@@ -1,0 +1,32 @@
+---
+description: SOLID y nombres de componentes, hooks, screens y services en chamba-ya-app.
+alwaysApply: true
+---
+
+# SOLID y nombres
+
+- **S:** un componente = un propósito. Un hook = una responsabilidad.
+- **O:** extiende con composición y props. No reabras un componente para otro caso.
+- **L:** si dos componentes o hooks comparten contrato, se pueden sustituir.
+- **I:** props pequeñas y enfocadas. Nada de un props-objeto con todo el feature.
+- **D:** la UI depende de hooks y services, no de `fetch` ni de storage concreto.
+
+Saca la lógica a un hook en cuanto pase de unas líneas o se reutilice.
+
+| Artefacto | Archivo |
+|---|---|
+| Componente | `UserProfileCard.tsx` |
+| Screen | `LoginScreen.tsx` |
+| Hook | `useUserProfile.ts` |
+| Service | `authService.ts` |
+| Tipos | `User.ts`, `AuthResponse.ts` |
+| API pública | `features/auth/index.ts` |
+
+```tsx
+export function LoginScreen() {
+  const { submit, isSubmitting, error } = useLogin();
+  // solo renderiza submit, isSubmitting y error
+}
+```
+
+Comentarios solo en lógica de negocio que no se entiende leyendo el código.

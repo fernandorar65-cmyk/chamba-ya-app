@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="es"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onboarding / Splash — ChambaYA</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="c818ab1edbd0302d===../../design-systems/azul-turquesa/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+  globalThis.tailwind = globalThis.tailwind || {};
+  globalThis.tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          'primary': '#1E293B',
+          'on-primary': '#FFFFFF',
+          'primary-container': '#F1F5F9',
+          'on-primary-container': '#1E293B',
+          'accent': '#2563EB',
+          'accent-hover': '#1D4ED8',
+          'on-accent': '#FFFFFF',
+          'accent-container': '#DBEAFE',
+          'on-accent-container': '#1E40AF',
+          'success': '#15803D',
+          'on-success': '#FFFFFF',
+          'success-container': '#DCFCE7',
+          'on-success-container': '#14532D',
+          'warning': '#B45309',
+          'on-warning': '#FFFFFF',
+          'warning-container': '#FEF3C7',
+          'on-warning-container': '#78350F',
+          'error': '#BA1A1A',
+          'on-error': '#FFFFFF',
+          'error-container': '#FFDAD6',
+          'on-error-container': '#93000A',
+          'verified': '#0369A1',
+          'on-verified': '#FFFFFF',
+          'verified-container': '#E0F2FE',
+          'on-verified-container': '#0C4A6E',
+          'surface': '#F8FAFC',
+          'surface-container-lowest': '#FFFFFF',
+          'surface-container-low': '#F1F5F9',
+          'surface-container': '#E2E8F0',
+          'surface-container-high': '#CBD5E1',
+          'on-surface': '#0A2540',
+          'on-surface-variant': '#475569',
+          'outline': '#64748B',
+          'outline-variant': '#CBD5E1',
+          'scrim': '#0A2540',
+        },
+        borderRadius: {
+          'sm': '8px',
+          'DEFAULT': '12px',
+          'md': '12px',
+          'lg': '16px',
+          'xl': '24px',
+          'full': '9999px',
+        },
+        spacing: {
+          'gutter-xs': '4px',
+          'gutter-sm': '8px',
+          'gutter-md': '12px',
+          'gutter-lg': '16px',
+          'gutter-xl': '24px',
+          'section': '32px',
+          'page-margin': '16px',
+        },
+        fontFamily: {
+          'display': ['"Inter"', 'sans-serif'],
+          'headline': ['"Inter"', 'sans-serif'],
+          'title': ['"Inter"', 'sans-serif'],
+          'body': ['"Inter"', 'sans-serif'],
+          'label': ['"Inter"', 'sans-serif'],
+          'caption': ['"Inter"', 'sans-serif'],
+          'mono': ['"JetBrains Mono"', 'monospace'],
+        },
+        fontSize: {
+          'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+          'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+          'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+          'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+          'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+          'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+          'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+          'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+          'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+          'caption': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+          'mono-code': ['20px', { lineHeight: '28px', letterSpacing: '2px', fontWeight: '600' }],
+        },
+        transitionDuration: {
+          'state-change': '120ms',
+          'surface-enter': '220ms',
+          'surface-exit': '160ms',
+        },
+        transitionDelay: {
+          'state-change': '0ms',
+          'surface-enter': '0ms',
+          'surface-exit': '0ms',
+        },
+        transitionTimingFunction: {
+          'state-change': 'ease-out',
+          'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        },
+      },
+    },
+  };
+  if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+  </head>
+  <body class="bg-surface text-on-surface font-body">
+    <div class="min-h-[884px] max-w-md mx-auto bg-surface flex flex-col justify-between px-page-margin py-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+      <header class="flex items-center justify-between pt-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-DEFAULT bg-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-accent text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">handyman</span>
+          </div>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tracking-tight">ChambaYA</span>
+        </div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant bg-surface-container-low px-gutter-md py-gutter-xs rounded-full">Lima &amp; Callao</span>
+      </header>
+  
+      <main class="flex flex-col gap-gutter-xl my-gutter-lg">
+        <div class="relative rounded-xl overflow-hidden shadow-sm border border-outline-variant/50 bg-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_B6EUe7pje7SH8KwYn33VlrB3A1YgP0cfwoxEE-kLYW4UmHx2fpaR1gWOwfFwr7pEOEZ5ageh-5sfYr4mTKuGv4uRT2pb21YjPVL9V2wHj9ph-mi6aYWnsnXaNOD-jrfUszbEePxzK6PB4EsJc5bAeKw14skhFfCGn05_ighhHqVmP5QkCLxJ9nrnh0l42Z2cM5VnS7ca2kMahH2go3B5Jg0EesF_1ptI6SK56CxJhZvoOmSQ_PC4oxCgMw" alt="Trabajadores peruanos de ChambaYA" class="w-full h-64 object-cover" data-stitch-original-src="9da5aa8a5ca22b95===../../images/onboarding_workers.jpg">
+          <div class="p-gutter-lg flex items-center justify-between bg-surface-container-lowest">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-verified text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Identidad verificada en cada oficio</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">+2,400</span>
+          </div>
+        </div>
+  
+        <section class="flex flex-col gap-gutter-md">
+          <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-primary text-balance">
+            Necesitas a alguien. Encuéntralo aquí
+          </h1>
+          <p data-design-text-token="body-lg" class="text-body-lg text-on-surface-variant text-pretty">
+            Gasfiteros, electricistas, mudanzas, limpieza y ayudantes de confianza en tu distrito, sin intermediarios ni rodeos.
+          </p>
+        </section>
+      </main>
+  
+      <footer class="flex flex-col gap-gutter-md pb-gutter-sm">
+        <a href="../v3-03-inicio-home/InicioHomeV3.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-accent hover:bg-accent-hover text-on-accent font-label text-label-lg px-gutter-xl py-gutter-md rounded-DEFAULT transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          <span data-design-text-token="label-lg">Buscar trabajadores</span>
+        </a>
+  
+        <a href="../v3-08-explorar-oportunidades/ExplorarOportunidadesV3.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-container-lowest hover:bg-surface-container-low text-primary border border-primary font-label text-label-lg px-gutter-xl py-gutter-md rounded-DEFAULT transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+          <span data-design-text-token="label-lg">Ofrecer mis servicios</span>
+        </a>
+  
+        <div class="text-center pt-gutter-xs">
+          <a href="../v3-02-registro-login/RegistroLoginV3.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary underline underline-offset-4">
+            Iniciar sesión o registrarse
+          </a>
+        </div>
+      </footer>
+    </div>
+  
+  
+  </body></html>

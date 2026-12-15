@@ -1,0 +1,22 @@
+---
+description: Estado, listas, estilos, accesibilidad y estados de UI en chamba-ya-app.
+alwaysApply: true
+---
+
+# React Native
+
+- Rutas tipadas con Expo Router. Respuestas de API tipadas.
+- Estado de servidor: TanStack Query. Estado de cliente: Zustand o Jotai. Redux solo si el feature no cabe en eso.
+- Estilos con `StyleSheet` o una solución tipada (NativeWind, Restyle, Unistyles). Sin estilos inline.
+- Listas largas con FlashList.
+- `React.memo`, `useCallback` y `useMemo` solo donde ya se midió un render de más.
+- Diferencias de plataforma con `Platform.OS` o archivos `.ios.tsx` / `.android.tsx`.
+- Toda screen cubre loading, error y vacío. Errores de red y offline con un mensaje recuperable.
+- Formularios con React Hook Form + Zod.
+- Teclado con `KeyboardAvoidingView` o equivalente.
+- Dark mode y accesibilidad (`accessibilityLabel`, contraste) desde el primer componente. El tema de producto es `@/shared/theme` (`useChambaTheme`). `src/constants/theme` queda solo para el starter de Expo.
+- Deep links con `expo-linking` cuando la ruta deba abrirse desde fuera.
+- Secretos fuera del cliente. Configuración por variables de entorno.
+- Tests de hooks y lógica de negocio crítica. Pocas dependencias nuevas: agrégalas cuando un feature las necesite, no antes.
+
+No migres el starter de Expo (`src/components`, `src/hooks`, `src/constants`) al crear una feature. El código nuevo entra en `features/` o `shared/`.
