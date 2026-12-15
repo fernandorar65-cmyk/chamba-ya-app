@@ -84,8 +84,18 @@ export const darkColors: AppColors = {
 };
 
 export const fontFamily = {
-  sans: 'Inter',
-  mono: 'JetBrains Mono',
+  regular: 'Inter_400Regular',
+  medium: 'Inter_500Medium',
+  semibold: 'Inter_600SemiBold',
+  bold: 'Inter_700Bold',
+  mono: 'JetBrainsMono_600SemiBold',
+} as const;
+
+const weightFamily = {
+  '400': fontFamily.regular,
+  '500': fontFamily.medium,
+  '600': fontFamily.semibold,
+  '700': fontFamily.bold,
 } as const;
 
 export const typography = {
@@ -141,13 +151,13 @@ export const bottomTabs = [
 ] as const;
 
 function text(
-  fontWeight: TextStyle['fontWeight'],
+  fontWeight: keyof typeof weightFamily,
   fontSize: number,
   lineHeight: number,
   letterSpacing: number,
 ): TextStyle {
   return {
-    fontFamily: fontFamily.sans,
+    fontFamily: weightFamily[fontWeight],
     fontWeight,
     fontSize,
     lineHeight,
